@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cómo controlar la caducidad de los certificados de clientes</title>
+<meta name="description" content="Guía para gestorías y asesorías: qué certificados vigilar, cómo sacar de Windows un listado con todas las caducidades y una rutina para renovar a tiempo.">
+<link rel="canonical" href="https://bretema-software.github.io/vencely/guias/caducidad-certificados-clientes-gestoria.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cómo controlar la caducidad de los certificados digitales de tus clientes">
+<meta property="og:description" content="Qué certificados vigilar en una gestoría, cómo listar todas las caducidades desde Windows y una rutina para que ninguno caduque.">
+<meta property="og:url" content="https://bretema-software.github.io/vencely/guias/caducidad-certificados-clientes-gestoria.html">
+<meta property="og:locale" content="es_ES">
+<meta name="theme-color" content="#edf0f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a30" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="../fuentes/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilos.css?v=3">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Cómo controlar la caducidad de los certificados digitales de tus clientes",
+      "description": "Guía para gestorías y asesorías: qué certificados vigilar, cómo sacar de Windows un listado con todas las caducidades y una rutina para renovar a tiempo.",
+      "inLanguage": "es-ES",
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "mainEntityOfPage": "https://bretema-software.github.io/vencely/guias/caducidad-certificados-clientes-gestoria.html",
+      "author": { "@type": "Organization", "name": "Brétema Software", "url": "https://bretema-software.github.io/vencely/" },
+      "publisher": { "@type": "Organization", "name": "Brétema Software", "logo": { "@type": "ImageObject", "url": "https://bretema-software.github.io/vencely/img/icono.svg" } }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Vencely", "item": "https://bretema-software.github.io/vencely/" },
+        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://bretema-software.github.io/vencely/guias/" },
+        { "@type": "ListItem", "position": 3, "name": "Caducidad de los certificados de tus clientes" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="ancho">
+    <a class="marca" href="../"><img src="../img/icono.svg" alt="" width="34" height="34">Vencely</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="../#funciones">Funciones</a>
+      <a href="./" aria-current="page">Guías</a>
+      <a href="../#preguntas">Preguntas</a>
+      <a href="../#soporte">Soporte</a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal articulo">
+  <div class="ancho">
+    <nav class="migas" aria-label="Migas de pan"><a href="../">Vencely</a><span aria-hidden="true">/</span><a href="./">Guías</a></nav>
+    <h1>Cómo controlar la caducidad de los certificados digitales de tus clientes</h1>
+    <p class="fecha">Actualizado el 30 de noviembre de 2026 · Brétema Software</p>
+
+    <p class="resumen">En una gestoría o asesoría, un certificado caducado puede dejar un modelo sin presentar en plazo. La solución no es complicada: saber qué certificados hay que vigilar, tener un listado con todas las fechas de caducidad y una rutina para renovar con margen. Esta guía explica cómo hacerlo, incluida una orden que saca el listado de Windows directamente a Excel.</p>
+
+    <div class="indice">
+      <p>En esta guía</p>
+      <ol>
+        <li><a href="#problema">Por qué se escapan las caducidades</a></li>
+        <li><a href="#vigilar">Qué certificados conviene vigilar</a></li>
+        <li><a href="#clientes">Un apunte sobre los certificados de los clientes</a></li>
+        <li><a href="#listado">Cómo sacar el listado de caducidades</a></li>
+        <li><a href="#rutina">Una rutina para que ninguno caduque</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+      </ol>
+    </div>
+
+    <h2 id="problema">Por qué se escapan las caducidades</h2>
+    <p>Un certificado no avisa en el momento en que más se necesita. Suele descubrirse que ha caducado al ir a presentar un modelo, muchas veces en los últimos días del plazo trimestral. En una gestoría el riesgo se multiplica por varias razones:</p>
+    <ul>
+      <li><strong>Muchas fechas distintas.</strong> Cada titular obtuvo su certificado en un momento diferente y cada emisor aplica su propia validez. Por ejemplo, los certificados de representante de la FNMT duran 2 años.</li>
+      <li><strong>Un margen corto para renovar.</strong> La FNMT permite renovar por internet en los 60 días anteriores a la caducidad. Antes no se puede, y después tampoco: un certificado caducado no se renueva y hay que solicitar uno nuevo.</li>
+      <li><strong>Renovaciones que exigen cita.</strong> Si el certificado ya se renovó una vez, o se obtuvo identificándose con otro certificado o con el DNIe, la FNMT pide acreditar la identidad en persona. Eso necesita días de margen.</li>
+      <li><strong>Caducidades que se van a concentrar.</strong> Con el paso de la FNMT a certificados de curva elíptica, el certificado de ciudadano emitido por «AC FNMT Usuarios» vale hasta el 31 de diciembre de 2028. Lo explicamos en <a href="certificados-rsa-fnmt-2028.html">Fin de los certificados RSA de la FNMT</a>.</li>
+    </ul>
+
+    <h2 id="vigilar">Qué certificados conviene vigilar</h2>
+    <div class="envoltura-tabla">
+      <table class="tabla texto">
+        <thead><tr><th scope="col">Certificado</th><th scope="col">Por qué importa</th></tr></thead>
+        <tbody>
+          <tr><td>De la gestoría y sus profesionales</td><td>Son los que se usan para presentar como colaborador social o como apoderado. Si caducan, se para el trabajo de todos los clientes a la vez.</td></tr>
+          <tr><td>De representante de empresas</td><td>Los de administrador único o solidario de la FNMT duran 2 años y se renuevan en los 60 días previos.</td></tr>
+          <tr><td>De clientes, si están instalados</td><td>Aunque no es lo ideal, en muchos despachos siguen instalados en algún equipo. Hay que saber cuáles son y cuándo caducan.</td></tr>
+          <tr><td>Del equipo o del servidor</td><td>Algunos programas instalan certificados en el almacén del equipo en lugar del de cada usuario. No aparecen al revisar solo el almacén personal.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="clientes">Un apunte sobre los certificados de los clientes</h2>
+    <p>El Ministerio de Asuntos Económicos y Transformación Digital recordó en 2022 que los certificados electrónicos son «de uso personal e intransferible» y que entregar el certificado y sus claves a un tercero no se ajusta a la normativa de servicios de confianza. El Banco de España también ha advertido de los riesgos de ceder el certificado a otra persona.</p>
+    <p>Para presentar en nombre de clientes sin tener su certificado, la Agencia Tributaria ofrece dos vías:</p>
+    <ul>
+      <li><strong>Colaboración social:</strong> para profesionales de un colegio o asociación con acuerdo con la Agencia Tributaria, que firman su adhesión individual.</li>
+      <li><strong>Registro de apoderamientos:</strong> el cliente apodera a la gestoría o a un profesional para trámites por internet.</li>
+    </ul>
+    <p>En los dos casos se trabaja con el certificado de la gestoría o del profesional, que pasa a ser el que no puede caducar. Esto es información general, no asesoramiento jurídico: consulta tu caso con tu colegio profesional.</p>
+
+    <h2 id="listado">Cómo sacar el listado de caducidades</h2>
+    <h3>Opción 1: una hoja de cálculo</h3>
+    <p>Es lo más habitual. Funciona si alguien la mantiene al día cada vez que se instala, renueva o retira un certificado. Columnas recomendadas:</p>
+    <ul>
+      <li>Cliente, titular y NIF.</li>
+      <li>Tipo de certificado (ciudadano, representante, sello…) y emisor.</li>
+      <li>Fecha de caducidad y fecha de aviso (60 días antes).</li>
+      <li>Responsable de la renovación y estado (pendiente, avisado al cliente, renovado).</li>
+    </ul>
+    <p>Su punto débil: la hoja solo sabe lo que alguien ha escrito en ella. Si se instala un certificado y no se apunta, no existe.</p>
+
+    <h3>Opción 2: sacar el listado de Windows a Excel</h3>
+    <p>Windows ya sabe qué certificados hay instalados y cuándo caduca cada uno. Esta orden de PowerShell lee el almacén personal del usuario y el del equipo, calcula los días que faltan y guarda un archivo <code>certificados.csv</code> en el Escritorio que se abre con Excel. Solo lee la parte pública de los certificados: no toca las claves privadas ni pide contraseñas. Abre <strong>Inicio → Windows PowerShell</strong> y pega:</p>
+<pre><code>Get-ChildItem Cert:\CurrentUser\My, Cert:\LocalMachine\My | Sort-Object NotAfter |
+  Select-Object @{n='Titular';e={$_.GetNameInfo('SimpleName',$false)}},
+    @{n='Emisor';e={$_.GetNameInfo('SimpleName',$true)}},
+    @{n='Caduca';e={$_.NotAfter.ToString('dd/MM/yyyy')}},
+    @{n='Dias';e={[int]($_.NotAfter - (Get-Date)).TotalDays}},
+    @{n='Almacen';e={if ($_.PSParentPath -like '*LocalMachine*') {'Equipo'} else {'Usuario'}}} |
+  Export-Csv "$env:USERPROFILE\Desktop\certificados.csv" -NoTypeInformation -Encoding UTF8 -Delimiter ';'</code></pre>
+    <p>La columna <strong>Dias</strong> indica cuántos días faltan; si es negativa, el certificado ya ha caducado. En el titular suele aparecer el nombre y el NIF. Hay que ejecutarla en cada equipo donde haya certificados instalados y repetirla cada vez que quieras actualizar el listado.</p>
+
+    <h3>Opción 3: una herramienta que lo haga sola</h3>
+    <p>Si no quieres depender de acordarte, <a href="../">Vencely</a> hace esta lectura cada vez que la abres: muestra todos los certificados instalados en el equipo con titular, NIF, emisor y días que faltan, ordenados por urgencia, y avisa antes de que caduquen los que marques. Funciona sin conexión, nunca accede a las claves privadas y la versión gratuita vigila 5 certificados.</p>
+
+    <h2 id="rutina">Una rutina para que ninguno caduque</h2>
+    <ol>
+      <li><strong>Revisa el listado una vez al mes</strong>, por ejemplo el primer día laborable, y antes de cada periodo trimestral de presentación.</li>
+      <li><strong>Avisa al cliente con 60 días de margen</strong>, que es cuando la FNMT abre la renovación por internet.</li>
+      <li><strong>Si la renovación necesita cita presencial</strong>, que el cliente la pida en cuanto le avises.</li>
+      <li><strong>Prioriza los certificados de la gestoría</strong>: de ellos dependen todos los clientes.</li>
+      <li><strong>Al renovar, retira el certificado antiguo</strong> del equipo para que el listado no se llene de caducados.</li>
+    </ol>
+    <p>Un aviso al cliente puede ser tan simple como este:</p>
+    <div class="nota">
+      <p>«Hola, María: tu certificado digital caduca el 15 de marzo. Desde hoy puedes renovarlo por internet en la web de tu emisor. Si caduca, habrá que pedir uno nuevo y puede hacer falta cita presencial. Avísanos cuando lo tengas renovado.»</p>
+    </div>
+
+    <h2 id="preguntas">Preguntas frecuentes</h2>
+    <h3>¿Con cuánto tiempo se puede renovar un certificado de la FNMT?</h3>
+    <p>El certificado de ciudadano y el de representante de administrador único o solidario se pueden renovar por internet en los 60 días anteriores a su caducidad, siempre que no hayan sido revocados.</p>
+    <h3>¿Qué pasa si el certificado ya ha caducado?</h3>
+    <p>No se puede renovar. Hay que solicitar un certificado nuevo, y la FNMT puede exigir acreditar la identidad en persona.</p>
+    <h3>¿Cuánto dura un certificado de representante de la FNMT?</h3>
+    <p>Dos años. Para renovarlo por internet hace falta un certificado de persona física de la FNMT.</p>
+    <h3>¿La orden de PowerShell muestra los certificados de Firefox?</h3>
+    <p>No. Firefox puede guardar certificados en su propio almacén, que Windows no ve. Para que aparezcan en el listado, el certificado tiene que estar instalado también en Windows.</p>
+
+    <h2>Fuentes</h2>
+    <ul class="fuentes">
+      <li>FNMT, <a href="https://www.sede.fnmt.gob.es/preguntas-frecuentes/certificado-de-persona-fisica/-/asset_publisher/eIal9z2VE0Kb/content/1158-cuando-he-de-renovar-mi-certificado-">«¿Cuándo he de renovar mi Certificado de persona física?»</a></li>
+      <li>FNMT, <a href="https://www.sede.fnmt.gob.es/certificados/certificado-de-representante/administrador-unico-solidario/renovar-certificado-ant">«Renovar certificado de representante de administrador único o solidario»</a></li>
+      <li>FNMT, <a href="https://www.sede.fnmt.gob.es/preguntas-frecuentes/-/asset_publisher/5a9kmeLaGgXw/content/1147-que-periodo-de-validez-tiene-un-certificado-de-representacion-emitido-por-la-fnmt-rcm-">«¿Qué período de validez tiene un certificado de representación?»</a></li>
+      <li>Ministerio de Asuntos Económicos y Transformación Digital, <a href="https://avance.digital.gob.es/es-es/Servicios/FirmaElectronica/Documents/Nota%20delegaci%C3%B3n%20de%20firma.pdf">nota sobre la delegación de la firma electrónica</a>, febrero de 2022.</li>
+      <li>Banco de España, <a href="https://clientebancario.bde.es/pcb/es/blog/riesgos-de-la-cesion-a-terceros-de-certificado-electronico.html">«Los riesgos de la cesión a terceros de nuestro certificado electrónico»</a>, 9 de septiembre de 2025.</li>
+      <li>Agencia Tributaria, <a href="https://sede.agenciatributaria.gob.es/Sede/colaborar-agencia-tributaria/colaboracion-social-presentacion-declaraciones/preguntas-frecuentes-sobre-colaboracion-social.html">«Preguntas frecuentes sobre colaboración social»</a> y <a href="https://sede.agenciatributaria.gob.es/Sede/procedimientos/ZP01.shtml">«Apoderamiento para trámites tributarios por internet»</a>.</li>
+    </ul>
+    <p class="fuentes">Esta guía es informativa y no constituye asesoramiento jurídico. Vencely no es una herramienta oficial ni está vinculada a la FNMT, a la Agencia Tributaria ni a ningún otro emisor de certificados.</p>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <span>© 2026 Brétema Software. Vencely no es una herramienta oficial.</span>
+    <nav aria-label="Pie">
+      <a href="./">Guías</a>
+      <a href="../privacidad.html">Privacidad</a>
+      <a href="../#soporte">Soporte</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
