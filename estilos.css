@@ -316,3 +316,4 @@ a:hover { text-decoration-thickness: 2px; }
 .lista-guias h2 a:hover { color: var(--sello); }
 .lista-guias p { margin: 0; color: var(--pizarra); }
 .lista-guias .fecha-guia { font-size: 14px; margin-top: 6px; }
+.tabla.texto td:first-child { white-space: normal; min-width: 9em; }
