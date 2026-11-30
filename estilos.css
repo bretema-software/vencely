@@ -284,3 +284,35 @@ a:hover { text-decoration-thickness: 2px; }
 .legal dt { font-weight: 600; }
 .legal dd { margin: 0; color: var(--pizarra); }
 @media (max-width: 600px) { .legal dl div { grid-template-columns: 1fr; gap: 2px; } }
+
+/* ── Guías ────────────────────────────────── */
+.migas { font-size: 14px; color: var(--pizarra); margin: 0 0 22px; }
+.migas a { color: var(--pizarra); }
+.migas span[aria-hidden] { margin: 0 6px; }
+.articulo h3 { font-size: 18px; font-weight: 600; margin: 28px 0 6px; }
+.articulo p, .articulo li { max-width: 40em; }
+.articulo ol { padding-left: 22px; }
+.articulo code { font-family: Consolas, "Cascadia Mono", ui-monospace, monospace; font-size: 0.9em; background: var(--papel); border: 1px solid var(--linea); border-radius: 4px; padding: 1px 5px; }
+.articulo pre { background: var(--papel); border: 1px solid var(--linea); border-radius: 8px; padding: 16px 18px; overflow-x: auto; font-size: 14px; line-height: 1.5; margin: 14px 0 8px; }
+.articulo pre code { background: none; border: 0; padding: 0; font-size: inherit; }
+.tabla { width: 100%; border-collapse: collapse; margin: 16px 0 8px; font-size: 16px; }
+.tabla th, .tabla td { text-align: left; vertical-align: top; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--linea); }
+.tabla th { font-weight: 600; border-bottom-color: var(--tinta); }
+.tabla td:first-child { white-space: nowrap; font-variant-numeric: tabular-nums; font-weight: 600; }
+.envoltura-tabla { overflow-x: auto; }
+.nota { background: var(--papel); border: 1px solid var(--linea); border-radius: 8px; padding: 16px 20px; margin: 24px 0; }
+.nota p { margin: 0; }
+.nota strong { color: var(--tinta); }
+.indice { border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); padding: 14px 0; margin: 28px 0 8px; font-size: 16px; }
+.indice p { margin: 0 0 6px; font-weight: 600; }
+.indice ol { margin: 0; }
+.indice li { margin-bottom: 2px; }
+.fuentes { font-size: 15px; color: var(--pizarra); }
+.fuentes li { margin-bottom: 6px; }
+.lista-guias { list-style: none; margin: 8px 0 0; padding: 0; border-top: 1px solid var(--linea); }
+.lista-guias li { padding: 22px 0; border-bottom: 1px solid var(--linea); max-width: none; }
+.lista-guias h2 { margin: 0 0 4px; font-size: 24px; }
+.lista-guias h2 a { color: var(--tinta); text-decoration: none; }
+.lista-guias h2 a:hover { color: var(--sello); }
+.lista-guias p { margin: 0; color: var(--pizarra); }
+.lista-guias .fecha-guia { font-size: 14px; margin-top: 6px; }
