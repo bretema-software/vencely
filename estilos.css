@@ -317,3 +317,8 @@ a:hover { text-decoration-thickness: 2px; }
 .lista-guias p { margin: 0; color: var(--pizarra); }
 .lista-guias .fecha-guia { font-size: 14px; margin-top: 6px; }
 .tabla.texto td:first-child { white-space: normal; min-width: 9em; }
+.cabecera-guia { margin: 0 0 32px; }
+.cabecera-guia img, .captura-guia img { width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--linea); }
+.captura-guia { margin: 18px 0 14px; }
+.captura-guia figcaption { color: var(--pizarra); font-size: 14px; margin-top: 8px; }
+.captura-guia.estrecha img { max-width: 460px; }
