@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vencely: caducidad de certificados digitales en Windows</title>
+<meta name="description" content="Vencely muestra los certificados digitales instalados en tu equipo Windows, cuándo caduca cada uno y te avisa antes. Solo lectura y sin conexión.">
+<meta name="theme-color" content="#edf0f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a30" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fuentes/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="ancho">
+    <a class="marca" href="./"><img src="img/icono.svg" alt="" width="34" height="34">Vencely</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#funciones">Funciones</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#soporte">Soporte</a>
+      <a href="privacidad.html">Privacidad</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="portada">
+    <div class="ancho">
+      <h1>Que ningún certificado caduque sin que lo sepas.</h1>
+      <p class="entradilla">Vencely muestra los certificados digitales instalados en tu equipo Windows, cuándo caduca cada uno y te avisa antes. Para gestorías, asesorías, despachos y profesionales que trabajan con varios certificados.</p>
+      <div class="acciones">
+        <a class="boton" href="https://apps.microsoft.com/detail/9PHWV9CPTG6H">Descargar en Microsoft Store</a>
+        <span class="detalle">Gratis para Windows 10 y 11</span>
+      </div>
+
+      <div class="calendario" aria-labelledby="titulo-calendario">
+        <h2 id="titulo-calendario">Los próximos 90 días, de un vistazo</h2>
+        <div class="eje">
+          <div class="tramo rojo"></div>
+          <div class="tramo ambar"></div>
+          <div class="tramo verde"></div>
+          <span class="marca-dia" style="left:0">Hoy</span>
+          <span class="marca-dia" style="left:calc(100% * 30 / 90)">30 días</span>
+          <span class="marca-dia" style="left:calc(100% * 60 / 90)">60 días</span>
+          <span class="marca-dia fin" style="left:100%">90 días</span>
+
+          <div class="cert rojo arriba" style="--d:12">
+            <span class="punto"></span><span class="tallo"></span>
+            <span class="rotulo"><strong>Elena Ruiz Martín</strong><span>caduca en 12 días</span></span>
+          </div>
+          <div class="cert ambar abajo" style="--d:38">
+            <span class="punto"></span><span class="tallo"></span>
+            <span class="rotulo"><strong>María García López</strong><span>caduca en 38 días</span></span>
+          </div>
+          <div class="cert ambar arriba" style="--d:52">
+            <span class="punto"></span><span class="tallo"></span>
+            <span class="rotulo"><strong>Construcciones del Norte SL</strong><span>caduca en 52 días</span></span>
+          </div>
+          <div class="cert verde abajo izq" style="--d:81">
+            <span class="punto"></span><span class="tallo"></span>
+            <span class="rotulo"><strong>Antonio Fernández Díaz</strong><span>caduca en 81 días</span></span>
+          </div>
+        </div>
+        <p class="pie-cal">Datos de ejemplo. Rojo: 30 días o menos. Ámbar: de 31 a 60 días. Verde: más de 60 días.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion captura">
+    <div class="ancho">
+      <figure>
+        <div class="marco">
+          <picture>
+            <source srcset="img/captura-oscuro.webp" media="(prefers-color-scheme: dark)">
+            <img src="img/captura-claro.webp" width="1600" height="900" loading="lazy" alt="Ventana de Vencely con el resumen de certificados vigentes, que caducan pronto, urgentes y caducados, y la lista de certificados con su emisor, fecha de caducidad y días que faltan.">
+          </picture>
+        </div>
+        <figcaption>Vencely en Windows 11, con certificados de ejemplo. Se adapta al modo claro y oscuro de Windows.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="seccion" id="funciones">
+    <div class="ancho dos">
+      <div>
+        <h2>Abres la aplicación y ya lo tienes.</h2>
+        <p class="intro">Sin cuentas, sin configuración y sin importar nada: Vencely lee los certificados que ya están instalados en Windows.</p>
+      </div>
+      <ul class="lista">
+        <li>
+          <h3>Todos los certificados en una lista</h3>
+          <p>Titular, NIF, empresa, emisor y fecha de caducidad de los certificados del usuario y del equipo, y del DNIe mientras está insertado.</p>
+        </li>
+        <li>
+          <h3>Ordenados por urgencia</h3>
+          <p>Primero los que caducan antes. Un resumen cuenta cuántos están vigentes, cuántos caducan pronto y cuántos son urgentes, y filtra la lista con un clic.</p>
+        </li>
+        <li>
+          <h3>Avisos antes de que caduquen</h3>
+          <p>Marca con la campana los certificados que quieres vigilar y Vencely te avisa cuando les queden 60 días o menos. La versión gratuita vigila 5.</p>
+        </li>
+        <li>
+          <h3>El camino para renovar</h3>
+          <p>En el detalle de cada certificado, indicaciones y enlace a la web del emisor para renovarlo.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="compromisos" aria-labelledby="titulo-compromisos">
+    <div class="ancho">
+      <h2 id="titulo-compromisos">Hecho para no tocar lo que no debe.</h2>
+      <p class="intro">Un certificado digital es tu firma. Por eso Vencely solo mira su parte pública y todo se queda en tu equipo.</p>
+      <ul class="nunca">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nunca abre, copia ni exporta claves privadas.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nunca pide contraseñas ni el PIN del DNIe.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nunca envía datos fuera de tu equipo: funciona sin conexión.</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Nunca instala ni borra certificados.</li>
+      </ul>
+      <div class="firma">
+        <img src="img/icono.svg" alt="" width="28" height="28">
+        <span>Brétema Software, editor de Vencely. <a href="privacidad.html">Política de privacidad completa</a></span>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion pro" id="pro">
+    <div class="ancho">
+      <h2>Vencely Pro, más adelante.</h2>
+      <p>Estamos valorando una versión Pro con avisos para todos tus certificados, notificaciones de Windows aunque la aplicación esté cerrada, exportación a Excel, PDF y calendario, y detección de copias .pfx olvidadas.</p>
+      <a class="enlace-fuerte" href="https://tally.so/r/dbdrEN">Avísame cuando salga Pro</a>
+    </div>
+  </section>
+
+  <section class="seccion" id="preguntas">
+    <div class="ancho dos">
+      <div>
+        <h2>Preguntas frecuentes</h2>
+      </div>
+      <div class="preguntas">
+        <details>
+          <summary>¿Vencely puede ver o copiar mis claves privadas?</summary>
+          <div class="respuesta"><p>No. Vencely solo lee la parte pública de cada certificado: titular, NIF, emisor, número de serie y fechas. Abre el almacén de certificados de Windows en modo de solo lectura y nunca accede a la clave privada. Por eso tampoco pide contraseñas ni el PIN del DNIe.</p></div>
+        </details>
+        <details>
+          <summary>¿Necesita conexión a internet?</summary>
+          <div class="respuesta"><p>No. Todo se hace en tu equipo. Solo se usa internet si pulsas un enlace, como la web de un emisor, que se abre en tu navegador.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué certificados aparecen?</summary>
+          <div class="respuesta"><p>Los del almacén Personal de Windows, del usuario y del equipo: los mismos que usan Edge, Chrome, Opera y la mayoría de programas de firma. Si tienes el DNIe o una tarjeta en un lector configurado en Windows, sus certificados aparecen mientras está insertado.</p></div>
+        </details>
+        <details>
+          <summary>Tengo un certificado en Firefox y no aparece</summary>
+          <div class="respuesta"><p>Firefox puede guardar los certificados en su propio almacén, que Vencely no lee. Si instalas el certificado también en Windows (doble clic sobre el archivo .pfx o .p12 e importar en el almacén Personal), aparecerá en Vencely, y Firefox podrá usarlo si tiene activada la opción de usar los certificados de Windows.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué son los certificados técnicos ocultos?</summary>
+          <div class="respuesta"><p>Son certificados que crean Windows u otros programas, como servidores de desarrollo, cifrado de archivos o redes de empresa. No identifican a una persona ni a una empresa y no sirven para trámites, así que Vencely los oculta. Puedes verlos con «Mostrar» al pie de la lista.</p></div>
+        </details>
+        <details>
+          <summary>¿De cuántos certificados avisa la versión gratuita?</summary>
+          <div class="respuesta"><p>De 5, los que tú elijas con la campana. La lista muestra todos tus certificados aunque tengas más. Avisa dentro de la aplicación de los que caducan en 60 días o menos y de los que caducaron hace 30 días o menos.</p></div>
+        </details>
+        <details>
+          <summary>¿Es una herramienta oficial?</summary>
+          <div class="respuesta"><p>No. Vencely no está vinculada a la FNMT, a la Agencia Tributaria ni a ningún otro emisor de certificados. Los avisos son una ayuda: renovar a tiempo es responsabilidad del titular.</p></div>
+        </details>
+        <details>
+          <summary>¿Qué pasa si desinstalo Vencely?</summary>
+          <div class="respuesta"><p>Se borran la aplicación y su archivo de preferencias. Tus certificados no se tocan y siguen instalados en Windows como antes.</p></div>
+        </details>
+        <details>
+          <summary>¿Funciona en mi equipo?</summary>
+          <div class="respuesta"><p>Funciona en Windows 10 (versión 1809 o posterior) y en Windows 11. En equipos con procesador ARM funciona con la emulación de Windows 11.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion soporte" id="soporte">
+    <div class="ancho">
+      <h2>¿Necesitas ayuda?</h2>
+      <p class="intro">Si un certificado no aparece o algo no funciona como esperas, escríbenos.</p>
+      <a class="correo" href="mailto:carlosgallego.apps@outlook.com?subject=Vencely">carlosgallego.apps@outlook.com</a>
+      <p class="nota">Nunca te pediremos tus certificados, contraseñas ni claves. Si quieres enseñarnos algo, basta con una captura de pantalla; puedes tapar los NIF.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <span>© 2026 Brétema Software. Vencely no es una herramienta oficial.</span>
+    <nav aria-label="Pie">
+      <a href="privacidad.html">Privacidad</a>
+      <a href="#soporte">Soporte</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
