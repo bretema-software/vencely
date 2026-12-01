@@ -263,6 +263,8 @@ a:hover { text-decoration-thickness: 2px; }
 .pie .ancho { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .pie nav { display: flex; gap: 20px; }
 .pie a { color: var(--pizarra); }
+.pie .firma { display: inline-flex; align-items: center; gap: 8px; }
+.pie .firma img { border-radius: 5px; flex: none; }
 
 /* ── Página legal ─────────────────────────── */
 .legal { padding: 48px 0 0; }
