@@ -260,7 +260,7 @@ a:hover { text-decoration-thickness: 2px; }
 
 /* Pie */
 .pie { margin-top: 112px; border-top: 1px solid var(--linea); padding: 28px 0 40px; font-size: 14px; color: var(--pizarra); }
-.pie .ancho { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.pie .ancho { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
 .pie nav { display: flex; gap: 20px; }
 .pie a { color: var(--pizarra); }
 .pie .firma { display: inline-flex; align-items: center; gap: 8px; }
