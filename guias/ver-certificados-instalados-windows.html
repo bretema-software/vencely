@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ver los certificados instalados en Windows y su caducidad</title>
+<meta name="description" content="Cuatro formas de ver qué certificados digitales tienes instalados en Windows 10 y 11 y cuándo caduca cada uno: certmgr, el navegador, PowerShell y Vencely.">
+<link rel="canonical" href="https://vencely.bretemasoftware.es/guias/ver-certificados-instalados-windows.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Ver los certificados instalados en Windows y su caducidad">
+<meta property="og:description" content="Certmgr, el navegador, PowerShell o Vencely: cómo saber qué certificados tienes y cuándo caducan.">
+<meta property="og:url" content="https://vencely.bretemasoftware.es/guias/ver-certificados-instalados-windows.html">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://vencely.bretemasoftware.es/img/guias/ver.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Lista de certificados de ejemplo ordenados por los días que faltan para su caducidad.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="robots" content="max-image-preview:large">
+<meta name="theme-color" content="#edf0f4" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1a30" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="../img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="../fuentes/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../estilos.css?v=4">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Ver los certificados digitales instalados en Windows y cuándo caducan",
+      "description": "Cuatro formas de ver qué certificados digitales tienes instalados en Windows 10 y 11 y cuándo caduca cada uno.",
+      "inLanguage": "es-ES",
+      "image": ["https://vencely.bretemasoftware.es/img/guias/ver.png"],
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "mainEntityOfPage": "https://vencely.bretemasoftware.es/guias/ver-certificados-instalados-windows.html",
+      "author": { "@type": "Organization", "name": "Brétema Software", "url": "https://vencely.bretemasoftware.es/" },
+      "publisher": { "@type": "Organization", "name": "Brétema Software", "logo": { "@type": "ImageObject", "url": "https://vencely.bretemasoftware.es/img/icono.svg" } }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Vencely", "item": "https://vencely.bretemasoftware.es/" },
+        { "@type": "ListItem", "position": 2, "name": "Guías", "item": "https://vencely.bretemasoftware.es/guias/" },
+        { "@type": "ListItem", "position": 3, "name": "Ver los certificados instalados en Windows" }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="ancho">
+    <a class="marca" href="../"><img src="../img/icono.svg" alt="" width="34" height="34">Vencely</a>
+    <nav class="menu" aria-label="Principal">
+      <a href="../#funciones">Funciones</a>
+      <a href="./" aria-current="page">Guías</a>
+      <a href="../#preguntas">Preguntas</a>
+      <a href="../#soporte">Soporte</a>
+    </nav>
+  </div>
+</header>
+
+<main class="legal articulo">
+  <div class="ancho">
+    <nav class="migas" aria-label="Migas de pan"><a href="../">Vencely</a><span aria-hidden="true">/</span><a href="./">Guías</a></nav>
+    <h1>Ver los certificados digitales instalados en Windows y cuándo caducan</h1>
+    <p class="fecha">Actualizado el 11 de diciembre de 2026 · Brétema Software</p>
+    <figure class="cabecera-guia"><img src="../img/guias/ver-linea.webp" width="1200" height="220" alt="Lista de certificados de ejemplo ordenados por los días que faltan para su caducidad, en rojo, ámbar y verde."></figure>
+
+    <p class="resumen">Windows guarda tus certificados digitales en su almacén de certificados, el mismo que usan Edge, Chrome y la mayoría de programas de firma. Puedes consultarlo de cuatro formas: con el administrador de certificados, desde el navegador, con una orden de PowerShell que los lista todos con los días que faltan, o con una aplicación como Vencely.</p>
+
+    <div class="indice">
+      <p>En esta guía</p>
+      <ol>
+        <li><a href="#certmgr">Con el administrador de certificados (certmgr)</a></li>
+        <li><a href="#equipo">Los certificados del equipo</a></li>
+        <li><a href="#navegador">Desde el navegador</a></li>
+        <li><a href="#powershell">Todos a la vez, con PowerShell</a></li>
+        <li><a href="#vencely">Con Vencely</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+      </ol>
+    </div>
+
+    <h2 id="certmgr">Con el administrador de certificados (certmgr)</h2>
+    <p>Es la herramienta que trae Windows y sirve en Windows 10 y 11.</p>
+    <ol>
+      <li>Pulsa <code>Windows + R</code>, escribe <code>certmgr.msc</code> y pulsa Intro.</li>
+      <li>En el panel izquierdo, abre <strong>Personal → Certificados</strong>. Ahí están los certificados con los que firmas y te identificas.</li>
+      <li>La columna <strong>Fecha de expiración</strong> muestra cuándo caduca cada uno. Pulsa su título para ordenarlos.</li>
+      <li>Haz doble clic en un certificado para ver su titular, su emisor y las fechas de validez en la pestaña <strong>General</strong>.</li>
+    </ol>
+    <p>Su límite: no calcula los días que faltan ni avisa, y mezcla tus certificados de firma con otros que crean Windows y algunos programas.</p>
+
+    <h2 id="equipo">Los certificados del equipo</h2>
+    <p>Algunos certificados no se instalan para tu usuario sino para todo el equipo, y no aparecen en <code>certmgr.msc</code>. Para verlos, abre <code>certlm.msc</code> con <code>Windows + R</code> (pide permisos de administrador) y entra en <strong>Personal → Certificados</strong>. Si tu equipo lo comparten varias personas, o un programa instaló el certificado por su cuenta, conviene mirar los dos sitios.</p>
+
+    <h2 id="navegador">Desde el navegador</h2>
+    <h3>Edge y Chrome</h3>
+    <p>Usan los certificados de Windows. Entra en <strong>Configuración → Privacidad y seguridad → Seguridad → Gestionar certificados</strong>. Según la versión, se abre la ventana de certificados de Windows o una página con un acceso a los certificados importados desde Windows. En la pestaña <strong>Personal</strong> verás los tuyos con su fecha de caducidad.</p>
+    <h3>Firefox</h3>
+    <p>Puede tener su propio almacén. Entra en <strong>Ajustes → Privacidad &amp; Seguridad → Certificados → Ver certificados</strong> y abre la pestaña <strong>Sus certificados</strong>. Los que solo están ahí no los ven Windows ni otros programas.</p>
+
+    <h2 id="powershell">Todos a la vez, con PowerShell</h2>
+    <p>Si tienes varios certificados, esta orden los lista todos, los del usuario y los del equipo, con su titular, emisor, fecha de caducidad y los días que faltan, ordenados por el que caduca antes. Solo lee la parte pública de los certificados: no toca las claves privadas ni pide contraseñas. Abre <strong>Inicio → Windows PowerShell</strong> y pega:</p>
+<pre><code>Get-ChildItem Cert:\CurrentUser\My, Cert:\LocalMachine\My | Sort-Object NotAfter | Format-Table -AutoSize `
+  @{n='Titular';e={$_.GetNameInfo('SimpleName',$false)}},
+  @{n='Emisor';e={$_.GetNameInfo('SimpleName',$true)}},
+  @{n='Caduca';e={$_.NotAfter.ToString('dd/MM/yyyy')}},
+  @{n='Dias';e={[int]($_.NotAfter - (Get-Date)).TotalDays}},
+  @{n='Almacen';e={if ($_.PSParentPath -like '*LocalMachine*') {'Equipo'} else {'Usuario'}}}</code></pre>
+    <p>Si en <strong>Dias</strong> sale un número negativo, ese certificado ya ha caducado. Para llevar el listado a Excel, usa la versión con exportación de <a href="caducidad-certificados-clientes-gestoria.html#listado">cómo controlar la caducidad de los certificados de tus clientes</a>. Y para saber si tus certificados son RSA o de curva elíptica, mira <a href="certificados-rsa-fnmt-2028.html#comprobar">fin de los certificados RSA de la FNMT</a>.</p>
+
+    <h2 id="vencely">Con Vencely</h2>
+    <figure class="captura-guia"><img src="../img/guias/uso-lista.webp" width="1600" height="900" loading="lazy" alt="Pantalla de Vencely con el resumen de certificados por estado y la lista con titular, emisor, fecha de caducidad y días que faltan."><figcaption>Vencely con certificados de ejemplo.</figcaption></figure>
+    <p><a href="../">Vencely</a> hace esta lectura cada vez que lo abres: muestra los certificados del usuario y del equipo con titular, NIF, emisor y días que faltan, ordenados por urgencia, separa los certificados técnicos y avisa antes de que caduquen los que marques. Es gratuito, funciona sin conexión y nunca accede a las claves privadas. En la <a href="como-usar-vencely.html">guía de uso de Vencely</a> lo tienes paso a paso.</p>
+
+    <h2 id="preguntas">Preguntas frecuentes</h2>
+    <h3>¿Dónde guarda Windows los certificados digitales?</h3>
+    <p>En el almacén de certificados. Los certificados con los que firmas están en el almacén <strong>Personal</strong>, que existe para cada usuario y para el equipo. Los certificados de las autoridades que los emiten están en otros almacenes, como «Entidades de certificación raíz de confianza».</p>
+    <h3>¿Por qué veo certificados que no reconozco?</h3>
+    <p>Windows y algunos programas crean sus propios certificados, por ejemplo para servidores de desarrollo (<code>localhost</code>), cifrado de archivos o redes de empresa. No sirven para trámites. No los borres si no sabes para qué sirven: algún programa podría dejar de funcionar.</p>
+    <h3>¿Puedo ver la caducidad del DNIe?</h3>
+    <p>Sí, cuando Windows ha registrado sus certificados, normalmente después de usarlo una vez con el PIN. Entonces aparecen en <strong>Personal</strong> como los demás.</p>
+    <h3>¿Ver los certificados es seguro?</h3>
+    <p>Sí. Consultar la lista o los datos de un certificado solo muestra su parte pública. Lo delicado es exportar un certificado con su clave privada (un archivo <code>.pfx</code>): no lo hagas si no lo necesitas y guárdalo con contraseña.</p>
+
+    <p class="fuentes">Esta guía es informativa. Los nombres de menús pueden variar ligeramente según la versión de Windows y del navegador. Vencely no es una herramienta oficial ni está vinculada a la FNMT, a la Agencia Tributaria ni a ningún otro emisor de certificados.</p>
+  </div>
+</main>
+
+<footer class="pie">
+  <div class="ancho">
+    <span>© 2026 Brétema Software. Vencely no es una herramienta oficial.</span>
+    <nav aria-label="Pie">
+      <a href="./">Guías</a>
+      <a href="../privacidad.html">Privacidad</a>
+      <a href="../#soporte">Soporte</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
