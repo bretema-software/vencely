@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://vencely.bretemasoftware.es/</loc><lastmod>2026-11-30</lastmod></url>
-  <url><loc>https://vencely.bretemasoftware.es/guias/</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vencely.bretemasoftware.es/guias/</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://vencely.bretemasoftware.es/guias/certificados-rsa-fnmt-2028.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vencely.bretemasoftware.es/privacidad.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://vencely.bretemasoftware.es/guias/caducidad-certificados-clientes-gestoria.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://vencely.bretemasoftware.es/guias/como-usar-vencely.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://vencely.bretemasoftware.es/guias/ver-certificados-instalados-windows.html</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
